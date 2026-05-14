@@ -153,3 +153,4 @@ C:\Users\lado7\Desktop\Board Games\obj\Debug\net8.0\refint\Board Games.dll
 C:\Users\lado7\Desktop\Board Games\obj\Debug\net8.0\Board Games.pdb
 C:\Users\lado7\Desktop\Board Games\obj\Debug\net8.0\Board Games.genruntimeconfig.cache
 C:\Users\lado7\Desktop\Board Games\obj\Debug\net8.0\ref\Board Games.dll
+C:\Users\lado7\Desktop\Board Games\obj\Debug\net8.0\Board Games.sourcelink.json
